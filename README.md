@@ -22,7 +22,7 @@ class Leebavanan:
         self.name        = "Leebavanan"
         self.location    = "Tamil Nadu, India"
         self.degree      = "B.Tech – Artificial Intelligence & Data Science"
-        self.university  = "Anna University (Affiliated)"
+        self.university  = "SNS College of Engineering (Anna University Affiliated)"
         self.gpa         = 7.71
 
         self.stack = [
@@ -161,17 +161,13 @@ print(me.motto())
 
 ---
 
-## 🚀 Featured Projects
-
-<div align="center">
+## 🚀 Featured Work
 
 | Project | Stack | Highlights |
 |:--------|:------|:-----------|
-| 🚗 [**Smart Car Parking System**](https://github.com/Leebavanan) | Python · IoT Sensors · SQL · OpenCV | Real-time slot monitoring with live availability display; reduces vehicle traffic congestion and boosts security using sensor data + camera feeds |
-| 🤟 [**Hand Sign Detection System**](https://github.com/Leebavanan) | Python · OpenCV · MediaPipe · TTS | Real-time sign language → text & voice converter; designed to help physically challenged individuals communicate effectively |
-| 🏙️ [**Civic Eye**](https://github.com/Leebavanan) | Python · Flask · SQL · Analytics | Civic issue reporting platform; auto-routes citizen complaints (roads, drainage, lighting) to PWD with analytics dashboard for resolution tracking |
+| 🖥️ **[Interactive Data Analyst Portfolio](https://lee-portfolio-kappa.vercel.app)** · [source code](https://github.com/Leebavanan/lee-portfolio) | HTML · CSS · JavaScript | Terminal-inspired responsive portfolio with an animated boot sequence, interactive command terminal, SEO/Open Graph tags and zero dependencies — deployed on Vercel and GitHub Pages |
 
-</div>
+> 📂 More data analytics and computer-vision case studies with source code and write-ups are being prepared. Follow [**@Leebavanan**](https://github.com/Leebavanan) for new repositories.
 
 ---
 
@@ -199,7 +195,7 @@ print(me.motto())
 
 | Degree | Institution | Year | Score |
 |:-------|:-----------|:----:|:-----:|
-| B.Tech – Artificial Intelligence & Data Science | Anna University (Affiliated), Tamil Nadu | 2025 | 7.71 / 10.0 |
+| B.Tech – Artificial Intelligence & Data Science | SNS College of Engineering (Anna University Affiliated), Tamil Nadu | 2025 | 7.71 / 10.0 |
 
 **Relevant Coursework:** Machine Learning · Data Visualization · Database Management · Deep Learning · Business Analytics
 
@@ -224,6 +220,7 @@ print(me.motto())
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Leebavanan-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Leebavanan)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-00B86B?style=flat-square&logo=vercel&logoColor=white)](https://lee-portfolio-kappa.vercel.app)
 [![Email](https://img.shields.io/badge/Email-leebavanan2226%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:leebavanan2226@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-38BDAE?style=flat-square&logo=googlemaps&logoColor=white)](https://www.google.com/maps/place/Tamil+Nadu)
 
