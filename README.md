@@ -221,6 +221,7 @@ print(me.motto())
 
 [![GitHub](https://img.shields.io/badge/GitHub-Leebavanan-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Leebavanan)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-00B86B?style=flat-square&logo=vercel&logoColor=white)](https://lee-portfolio-kappa.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leebavanan-t/)
 [![Email](https://img.shields.io/badge/Email-leebavanan2226%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:leebavanan2226@gmail.com)
 [![Location](https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-38BDAE?style=flat-square&logo=googlemaps&logoColor=white)](https://www.google.com/maps/place/Tamil+Nadu)
 
